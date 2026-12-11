@@ -1,0 +1,13 @@
+{
+  "serverName": "FlanticMC",
+  "gamemode": "Practice",
+  "updatedAt": null,
+  "server": null,
+  "onlinePlayers": [],
+  "players": [],
+  "leaderboards": {
+    "kills": [],
+    "deaths": [],
+    "playtime": []
+  }
+}
