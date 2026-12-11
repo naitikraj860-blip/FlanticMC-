@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#20242b">
+  <meta name="description" content="Inspect live FlanticMC player profiles and server statistics.">
+  <title>Players | FlanticMC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ticker"><span>✦ FLANTICMC PRACTICE NETWORK</span><span>JAVA + BEDROCK SUPPORTED</span><span>PLAY.FLANTICMC.SPACE</span><span>✦ FLANTICMC PRACTICE NETWORK</span></div>
+  <header class="navbar">
+    <a class="logo" href="index.html"><span class="logo-icon">F</span><span>FLANTIC<span>MC</span><small>PRACTICE NETWORK</small></span></a>
+    <nav id="nav"><a href="index.html">⌂ HOME</a><a href="leaderboard.html">♜ LEADERBOARD</a><a href="players.html">♙ PLAYERS</a><a href="patrons.html">♡ PATRONS</a><a href="vote.html">☆ VOTE</a><a href="rules.html">▤ RULES</a><a href="contact.html">✉ CONTACT</a></nav>
+    <div class="nav-actions"><a class="store-btn" href="https://store.flanticmc.space" target="_blank" rel="noopener">▣ STORE</a><button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button></div>
+  </header>
+  <main>
+    <section class="section wrap" id="players-page">
+      <div class="section-head">
+        <div><span class="eyebrow">LIVE SERVER DIRECTORY</span><h2>PLAYER <span class="blue-word">INSPECTOR.</span></h2></div>
+        <p>Search every known player and inspect their public profile, statistics and live server details.</p>
+      </div>
+      <div class="player-server-summary" id="playerServerSummary" aria-live="polite">
+        <div><small>SERVER STATUS</small><strong id="playerStatus">WAITING FOR SERVER SYNC</strong></div>
+        <div><small>PLAYERS ONLINE</small><strong id="playerOnlineCount">—</strong></div>
+        <div><small>KNOWN PROFILES</small><strong id="playerTotalCount">—</strong></div>
+        <div><small>SERVER VERSION</small><strong id="playerServerVersion">—</strong></div>
+        <div><small>LAST SYNC</small><strong id="playerLastSync">—</strong></div>
+      </div>
+      <div class="player-layout">
+        <section class="player-browser" aria-label="Player directory">
+          <div class="player-search">
+            <label for="playerSearch">SEARCH NAME OR UUID</label>
+            <input id="playerSearch" type="search" placeholder="Type a player name or UUID…" autocomplete="off">
+            <span id="playerResultCount" aria-live="polite">WAITING FOR PLAYER DATA</span>
+          </div>
+          <div id="playerDirectory" class="player-directory" aria-live="polite">
+            <div class="empty">PLAYER PROFILES WILL APPEAR AFTER THE PLUGIN'S FIRST SYNC.</div>
+          </div>
+        </section>
+        <section class="player-inspector" id="playerInspector" aria-label="Selected player details">
+          <div class="player-inspector-empty"><span class="eyebrow">PLAYER INSPECTOR</span><h3>SELECT A PLAYER</h3><p>Choose a profile from the directory to view its complete available details.</p></div>
+        </section>
+      </div>
+      <section class="player-server-details" id="playerServerDetails" aria-label="Server details" hidden></section>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-top">
+      <div class="footer-about"><a class="logo footer-logo" href="index.html"><span class="logo-icon">F</span><span>FLANTIC<span>MC</span><small>PRACTICE NETWORK</small></span></a><p>The ultimate Practice experience. Built for players, powered by the community. Join FlanticMC and enter the arena.</p><div class="socials"><a href="https://discord.gg/bsjFa4ZJfn" aria-label="Discord">◉</a><a href="https://discord.gg/bsjFa4ZJfn" aria-label="Community">▶</a></div></div>
+      <div><h4>NAVIGATION</h4><a href="leaderboard.html">LEADERBOARD</a><a href="players.html">PLAYER INSPECTOR</a><a href="https://store.flanticmc.space">THE STORE</a></div>
+      <div><h4>LEGAL</h4><a href="rules.html">SERVER RULES</a><a href="contact.html">CONTACT</a><a href="rules.html">PRIVACY POLICY</a></div>
+    </div>
+    <div class="wrap footer-bottom"><span>● <b id="footerOnline">—</b> ACTIVE PLAYERS RIGHT NOW</span><span>© <span id="year"></span> FLANTICMC. NOT AN OFFICIAL MINECRAFT PRODUCT.</span></div>
+  </footer>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
